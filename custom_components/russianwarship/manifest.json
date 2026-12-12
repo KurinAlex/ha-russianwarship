@@ -1,7 +1,12 @@
 {
   "domain": "russianwarship",
   "name": "RussianWarship.rip",
-  "codeowners": ["@KurinAlex"],
+  "categories": [
+    "news_social_media"
+  ],
+  "codeowners": [
+    "@KurinAlex"
+  ],
   "config_flow": true,
   "documentation": "https://github.com/KurinAlex/ha-russianwarship",
   "integration_type": "service",
