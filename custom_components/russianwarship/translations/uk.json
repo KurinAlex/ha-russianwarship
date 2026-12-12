@@ -1,0 +1,122 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Додати статистику втрат росії у війні проти України, яку щодня публікує Генеральний штаб ЗСУ через russianwarship.rip. Оновлення перевіряються щогодини."
+      }
+    },
+    "error": {
+      "cannot_connect": "Не вдалося підключитися",
+      "invalid_response": "API повернув неочікувану відповідь.",
+      "unknown": "Неочікувана помилка"
+    },
+    "abort": {
+      "single_instance_allowed": "Вже налаштовано. Можливе лише одне налаштування."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "day": {
+        "name": "День війни"
+      },
+      "date": {
+        "name": "Дата звіту"
+      },
+      "personnel_units": {
+        "name": "Особовий склад"
+      },
+      "tanks": {
+        "name": "Танки"
+      },
+      "armoured_fighting_vehicles": {
+        "name": "Бойові броньовані машини"
+      },
+      "artillery_systems": {
+        "name": "Артилерійські системи"
+      },
+      "mlrs": {
+        "name": "РСЗВ"
+      },
+      "aa_warfare_systems": {
+        "name": "Засоби ППО"
+      },
+      "planes": {
+        "name": "Літаки"
+      },
+      "helicopters": {
+        "name": "Гелікоптери"
+      },
+      "vehicles_fuel_tanks": {
+        "name": "Автомобільна техніка та автоцистерни"
+      },
+      "warships_cutters": {
+        "name": "Кораблі та катери"
+      },
+      "cruise_missiles": {
+        "name": "Крилаті ракети"
+      },
+      "uav_systems": {
+        "name": "БПЛА оперативно-тактичного рівня"
+      },
+      "special_military_equip": {
+        "name": "Спеціальна техніка"
+      },
+      "atgm_srbm_systems": {
+        "name": "Установки ОТРК/ТРК"
+      },
+      "submarines": {
+        "name": "Підводні човни"
+      },
+      "personnel_units_increase": {
+        "name": "Особовий склад: приріст за добу"
+      },
+      "tanks_increase": {
+        "name": "Танки: приріст за добу"
+      },
+      "armoured_fighting_vehicles_increase": {
+        "name": "Бойові броньовані машини: приріст за добу"
+      },
+      "artillery_systems_increase": {
+        "name": "Артилерійські системи: приріст за добу"
+      },
+      "mlrs_increase": {
+        "name": "РСЗВ: приріст за добу"
+      },
+      "aa_warfare_systems_increase": {
+        "name": "Засоби ППО: приріст за добу"
+      },
+      "planes_increase": {
+        "name": "Літаки: приріст за добу"
+      },
+      "helicopters_increase": {
+        "name": "Гелікоптери: приріст за добу"
+      },
+      "vehicles_fuel_tanks_increase": {
+        "name": "Автомобільна техніка та автоцистерни: приріст за добу"
+      },
+      "warships_cutters_increase": {
+        "name": "Кораблі та катери: приріст за добу"
+      },
+      "cruise_missiles_increase": {
+        "name": "Крилаті ракети: приріст за добу"
+      },
+      "uav_systems_increase": {
+        "name": "БПЛА оперативно-тактичного рівня: приріст за добу"
+      },
+      "special_military_equip_increase": {
+        "name": "Спеціальна техніка: приріст за добу"
+      },
+      "atgm_srbm_systems_increase": {
+        "name": "Установки ОТРК/ТРК: приріст за добу"
+      },
+      "submarines_increase": {
+        "name": "Підводні човни: приріст за добу"
+      }
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "Помилка отримання даних з russianwarship.rip: {error}"
+    }
+  }
+}

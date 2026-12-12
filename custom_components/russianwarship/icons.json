@@ -1,0 +1,102 @@
+{
+  "entity": {
+    "sensor": {
+      "day": {
+        "default": "mdi:calendar-today"
+      },
+      "date": {
+        "default": "mdi:calendar"
+      },
+      "personnel_units": {
+        "default": "mdi:account-group"
+      },
+      "personnel_units_increase": {
+        "default": "mdi:account-group"
+      },
+      "tanks": {
+        "default": "mdi:tank"
+      },
+      "tanks_increase": {
+        "default": "mdi:tank"
+      },
+      "armoured_fighting_vehicles": {
+        "default": "mdi:shield-car"
+      },
+      "armoured_fighting_vehicles_increase": {
+        "default": "mdi:shield-car"
+      },
+      "artillery_systems": {
+        "default": "mdi:bullseye-arrow"
+      },
+      "artillery_systems_increase": {
+        "default": "mdi:bullseye-arrow"
+      },
+      "mlrs": {
+        "default": "mdi:rocket-launch"
+      },
+      "mlrs_increase": {
+        "default": "mdi:rocket-launch"
+      },
+      "aa_warfare_systems": {
+        "default": "mdi:radar"
+      },
+      "aa_warfare_systems_increase": {
+        "default": "mdi:radar"
+      },
+      "planes": {
+        "default": "mdi:airplane"
+      },
+      "planes_increase": {
+        "default": "mdi:airplane"
+      },
+      "helicopters": {
+        "default": "mdi:helicopter"
+      },
+      "helicopters_increase": {
+        "default": "mdi:helicopter"
+      },
+      "vehicles_fuel_tanks": {
+        "default": "mdi:truck"
+      },
+      "vehicles_fuel_tanks_increase": {
+        "default": "mdi:truck"
+      },
+      "warships_cutters": {
+        "default": "mdi:ferry"
+      },
+      "warships_cutters_increase": {
+        "default": "mdi:ferry"
+      },
+      "cruise_missiles": {
+        "default": "mdi:rocket"
+      },
+      "cruise_missiles_increase": {
+        "default": "mdi:rocket"
+      },
+      "uav_systems": {
+        "default": "mdi:quadcopter"
+      },
+      "uav_systems_increase": {
+        "default": "mdi:quadcopter"
+      },
+      "special_military_equip": {
+        "default": "mdi:excavator"
+      },
+      "special_military_equip_increase": {
+        "default": "mdi:excavator"
+      },
+      "atgm_srbm_systems": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "atgm_srbm_systems_increase": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "submarines": {
+        "default": "mdi:submarine"
+      },
+      "submarines_increase": {
+        "default": "mdi:submarine"
+      }
+    }
+  }
+}

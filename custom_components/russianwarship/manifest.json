@@ -1,0 +1,13 @@
+{
+  "domain": "russianwarship",
+  "name": "RussianWarship.rip",
+  "codeowners": ["@KurinAlex"],
+  "config_flow": true,
+  "documentation": "https://github.com/KurinAlex/ha-russianwarship",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/KurinAlex/ha-russianwarship/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

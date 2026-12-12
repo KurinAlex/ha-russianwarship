@@ -1,0 +1,122 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Add statistics of Russian losses in the war against Ukraine, published daily by the General Staff of the Armed Forces of Ukraine via russianwarship.rip. Data is checked for updates every hour."
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_response": "The API returned an unexpected response.",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured. Only a single configuration possible."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "day": {
+        "name": "War day"
+      },
+      "date": {
+        "name": "Report date"
+      },
+      "personnel_units": {
+        "name": "Personnel"
+      },
+      "tanks": {
+        "name": "Tanks"
+      },
+      "armoured_fighting_vehicles": {
+        "name": "Armoured fighting vehicles"
+      },
+      "artillery_systems": {
+        "name": "Artillery systems"
+      },
+      "mlrs": {
+        "name": "Multiple launch rocket systems"
+      },
+      "aa_warfare_systems": {
+        "name": "Anti-aircraft warfare systems"
+      },
+      "planes": {
+        "name": "Planes"
+      },
+      "helicopters": {
+        "name": "Helicopters"
+      },
+      "vehicles_fuel_tanks": {
+        "name": "Vehicles and fuel tanks"
+      },
+      "warships_cutters": {
+        "name": "Warships and cutters"
+      },
+      "cruise_missiles": {
+        "name": "Cruise missiles"
+      },
+      "uav_systems": {
+        "name": "UAV systems"
+      },
+      "special_military_equip": {
+        "name": "Special military equipment"
+      },
+      "atgm_srbm_systems": {
+        "name": "ATGM/SRBM systems"
+      },
+      "submarines": {
+        "name": "Submarines"
+      },
+      "personnel_units_increase": {
+        "name": "Personnel daily increase"
+      },
+      "tanks_increase": {
+        "name": "Tanks daily increase"
+      },
+      "armoured_fighting_vehicles_increase": {
+        "name": "Armoured fighting vehicles daily increase"
+      },
+      "artillery_systems_increase": {
+        "name": "Artillery systems daily increase"
+      },
+      "mlrs_increase": {
+        "name": "Multiple launch rocket systems daily increase"
+      },
+      "aa_warfare_systems_increase": {
+        "name": "Anti-aircraft warfare systems daily increase"
+      },
+      "planes_increase": {
+        "name": "Planes daily increase"
+      },
+      "helicopters_increase": {
+        "name": "Helicopters daily increase"
+      },
+      "vehicles_fuel_tanks_increase": {
+        "name": "Vehicles and fuel tanks daily increase"
+      },
+      "warships_cutters_increase": {
+        "name": "Warships and cutters daily increase"
+      },
+      "cruise_missiles_increase": {
+        "name": "Cruise missiles daily increase"
+      },
+      "uav_systems_increase": {
+        "name": "UAV systems daily increase"
+      },
+      "special_military_equip_increase": {
+        "name": "Special military equipment daily increase"
+      },
+      "atgm_srbm_systems_increase": {
+        "name": "ATGM/SRBM systems daily increase"
+      },
+      "submarines_increase": {
+        "name": "Submarines daily increase"
+      }
+    }
+  },
+  "exceptions": {
+    "update_failed": {
+      "message": "Error fetching data from russianwarship.rip: {error}"
+    }
+  }
+}
