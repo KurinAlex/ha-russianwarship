@@ -58,6 +58,9 @@ SENSOR_DESCRIPTIONS: tuple[RussianWarshipSensorEntityDescription, ...] = (
     RussianWarshipSensorEntityDescription(
         key="day",
         translation_key="day",
+        # A state class gives the sensor long-term statistics, which the
+        # history backfill fills in for every day of the war.
+        state_class=SensorStateClass.MEASUREMENT,
         value_fn=lambda data: data.day,
     ),
     RussianWarshipSensorEntityDescription(

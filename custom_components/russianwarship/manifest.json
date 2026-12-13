@@ -4,6 +4,9 @@
   "categories": [
     "news_social_media"
   ],
+  "after_dependencies": [
+    "recorder"
+  ],
   "codeowners": [
     "@KurinAlex"
   ],
@@ -14,5 +17,5 @@
   "issue_tracker": "https://github.com/KurinAlex/ha-russianwarship/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
