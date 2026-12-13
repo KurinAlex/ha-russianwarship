@@ -1,11 +1,11 @@
 {
   "domain": "russianwarship",
   "name": "RussianWarship.rip",
-  "categories": [
-    "news_social_media"
-  ],
   "after_dependencies": [
     "recorder"
+  ],
+  "categories": [
+    "news_social_media"
   ],
   "codeowners": [
     "@KurinAlex"
