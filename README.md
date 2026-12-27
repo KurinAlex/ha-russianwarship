@@ -35,10 +35,10 @@ When the integration is set up, it loads every daily report since the start of t
 
 ## Installation
 
-### HACS (custom repository)
+### HACS
 
-1. In HACS, open **⋮ → Custom repositories** and add this repository's URL with the category **Integration**.
-2. Install **RussianWarship.rip** and restart Home Assistant.
+1. In HACS, search for **RussianWarship.rip** and open it.
+2. Select **Download** and restart Home Assistant.
 
 ### Manual
 
